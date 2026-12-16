@@ -1,0 +1,37 @@
+{
+  "as_of": "2025-01-28",
+  "payouts": 24,
+  "statuses": {
+    "matched": 14,
+    "pending": 2,
+    "review": 8
+  },
+  "by_currency": {
+    "EUR": {
+      "payouts": 16,
+      "matched": 9,
+      "pending": 2,
+      "review": 5,
+      "reported_minor": 363893
+    },
+    "USD": {
+      "payouts": 8,
+      "matched": 5,
+      "pending": 0,
+      "review": 3,
+      "reported_minor": 222768
+    }
+  },
+  "issues": {
+    "bank_amount_mismatch": 2,
+    "bank_currency_mismatch": 1,
+    "late_bank": 1,
+    "ledger_amount_mismatch": 2,
+    "ledger_currency_mismatch": 1,
+    "missing_bank": 1,
+    "missing_ledger": 1,
+    "pending_bank": 2
+  },
+  "unlinked_groups": 2,
+  "unlinked_records": 3
+}
